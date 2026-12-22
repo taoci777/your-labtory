@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.rst
+!/index.html
+!/app.js
+!/lab.js
+!/style.css
+!/test.cjs
+!/sprites.py
+!/art/
+!/art/*.png
